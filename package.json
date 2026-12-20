@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "opencode-plugin-left-arrow-sessions",
+  "version": "0.1.0",
+  "description": "Open the OpenCode Sessions dialog with the left arrow key when the prompt is empty",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    "./tui": "./tui.ts"
+  },
+  "files": [
+    "tui.ts",
+    "shortcut.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "^2.0.23 || ^0.0.0-dev"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.6.5",
+    "@opentui/core": "^0.9.19",
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}
